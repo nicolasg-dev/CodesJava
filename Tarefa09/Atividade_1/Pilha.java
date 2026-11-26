@@ -26,8 +26,6 @@ public class Pilha {
     public boolean empty(){
         try {
             valida.validar(topo);
-            System.out.println("A pilha não está vazia.");
-            return false;
 
         } catch (PilhaVaziaException e) {
 
@@ -35,6 +33,7 @@ public class Pilha {
                                 e.getMessage());
             return true;
         }
+        return false;
     }
 
     public int top(){
