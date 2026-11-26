@@ -2,6 +2,7 @@ package pilhaComGenerics;
 import java.util.ArrayList;
 
 public class Pilha <T>{
+    ValidaPilha <T> valida = new ValidaPilha <> ();
     private T topo;
     public void set(T v) {
         this.topo = v;
@@ -28,9 +29,18 @@ public class Pilha <T>{
     }
 
     public boolean isEmpty(){
-        if (pilha.size() == 0) return true;
+        try {
+            valida.validar(topo);
+
+        } catch (PilhaVaziaException e) {
+
+            System.out.println("Erro na validação: " + 
+                                e.getMessage());
+            return true;
+        }
         return false;
     }
+
     
     public void printpilha(){
 

@@ -2,6 +2,7 @@ package pilhaSemGenerics;
 import java.util.ArrayList;
 
 public class PilhaSemGenerics {
+    ValidaPilha valida = new ValidaPilha();
     private ArrayList<Object> pilha = new ArrayList<>();
     private Object topo = "";
 
@@ -23,7 +24,15 @@ public class PilhaSemGenerics {
     }
 
     public boolean isEmpty(){
-        if (pilha.size() == 0) return true;
+        try {
+            valida.validar(topo);
+
+        } catch (PilhaVaziaException e) {
+
+            System.out.println("Erro na validação: " + 
+                                e.getMessage());
+            return true;
+        }
         return false;
     }
     
