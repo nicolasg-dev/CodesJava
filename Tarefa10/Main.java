@@ -1,11 +1,11 @@
 import java.util.Scanner;
 
-import cliente.GUI_generics;
+import cliente.*;
 
 public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        GUI_generics gui = new GUI_generics ();
+        GUI gui = new GUI ();
 
         gui.executar();
 
