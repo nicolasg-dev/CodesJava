@@ -22,8 +22,8 @@ public class GUI_generics{
         System.out.println("Pilha (Number):");
         pilhaNum.printpilha();
 
-        pilhaStr.push(1);
-        pilhaNum.push("Maçã");
+        pilhaStr.push(1); // O compilador não aceita
+        pilhaNum.push("Maçã"); // O compilador não aceita
 
     }
     
