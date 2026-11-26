@@ -4,7 +4,7 @@ import java.util.Scanner;
 import pilhaSemGenerics.*;
 
 public class GUI{
-    PilhaSemGenerics pilha = new PilhaSemGenerics();
+    PilhaSemGenerics     pilha = new PilhaSemGenerics();
     Scanner scanner = new Scanner(System.in);
     public void executar() {
         int opcao;
